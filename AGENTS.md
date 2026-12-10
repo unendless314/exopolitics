@@ -51,7 +51,7 @@ No automated test suite is committed yet. For new executable code:
 Before opening a PR, validate changed YAML with the intended parser and verify references such as `category_id`, `fetch_group`, and `schedule_class`.
 
 ## Commit & Pull Request Guidelines
-Follow the existing commit style: short, imperative subjects (example: `Refine architecture planning docs`). Keep subject lines specific and do not end with punctuation.
+Follow the existing commit style: short, imperative subjects (example: `Refine architecture planning docs`). Keep subject lines specific and do not end with punctuation. A workflow prefix ending in a colon (e.g. `S2-T3 round-0: `) may precede the subject; these rules apply to the text after the prefix.
 
 PRs should include a concise summary, affected paths, rationale for structural moves, and linked docs/issues. Include screenshots only for visual output changes and list deferred decisions.
 
