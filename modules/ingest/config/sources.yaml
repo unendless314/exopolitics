@@ -139,70 +139,71 @@ sources:
     xml_url: https://thedebrief.org/category/science/feed/
     html_url: https://thedebrief.org/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 4
     schedule_class: daily
     sanitization_profile: default_html_article
+    notes: "Disabled on 2026-12-12: Category feed returns 404 since the 2026-11-17 Roundtable platform migration; replaced by the site-wide feed (id 99). Entry kept so historical articles keep their source title in reports."
   - id: 13
     title: The Debrief (Defense)
     xml_url: https://thedebrief.org/category/defense/feed/
     html_url: https://thedebrief.org/category/defense/
     category_id: 1
-    enabled: true
+    enabled: false
     fetch_group: 5
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: New feed split to evaluate category yield."
+    notes: "Added on 2026-07-20: New feed split to evaluate category yield. Disabled on 2026-12-12: Category feed returns 404 since the 2026-11-17 Roundtable platform migration; replaced by the site-wide feed (id 99). Entry kept so historical articles keep their source title in reports."
   - id: 14
     title: The Debrief (Space)
     xml_url: https://thedebrief.org/category/space/feed/
     html_url: https://thedebrief.org/category/space/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 6
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: New feed split to evaluate category yield."
+    notes: "Added on 2026-07-20: New feed split to evaluate category yield. Disabled on 2026-12-12: Category feed returns 404 since the 2026-11-17 Roundtable platform migration; replaced by the site-wide feed (id 99). Entry kept so historical articles keep their source title in reports."
   - id: 15
     title: The Debrief (Astronomy)
     xml_url: https://thedebrief.org/category/astronomy/feed/
     html_url: https://thedebrief.org/category/astronomy/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 7
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: New feed split to evaluate category yield."
+    notes: "Added on 2026-07-20: New feed split to evaluate category yield. Disabled on 2026-12-12: Category feed returns 404 since the 2026-11-17 Roundtable platform migration; replaced by the site-wide feed (id 99). Entry kept so historical articles keep their source title in reports."
   - id: 16
     title: The Debrief (Physics)
     xml_url: https://thedebrief.org/category/physics/feed/
     html_url: https://thedebrief.org/category/physics/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 8
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: New feed split to evaluate category yield."
+    notes: "Added on 2026-07-20: New feed split to evaluate category yield. Disabled on 2026-12-12: Category feed returns 404 since the 2026-11-17 Roundtable platform migration; replaced by the site-wide feed (id 99). Entry kept so historical articles keep their source title in reports."
   - id: 17
     title: The Debrief (Technology)
     xml_url: https://thedebrief.org/category/tech/feed/
     html_url: https://thedebrief.org/category/tech/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 1
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: New feed split to evaluate category yield."
+    notes: "Added on 2026-07-20: New feed split to evaluate category yield. Disabled on 2026-12-12: Category feed returns 404 since the 2026-11-17 Roundtable platform migration; replaced by the site-wide feed (id 99). Entry kept so historical articles keep their source title in reports."
   - id: 18
     title: The Debrief (Energy)
     xml_url: https://thedebrief.org/category/energy/feed/
     html_url: https://thedebrief.org/category/energy/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 2
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: New feed split to evaluate category yield."
+    notes: "Added on 2026-07-20: New feed split to evaluate category yield. Disabled on 2026-12-12: Category feed returns 404 since the 2026-11-17 Roundtable platform migration; replaced by the site-wide feed (id 99). Entry kept so historical articles keep their source title in reports."
   - id: 19
     title: Space.com
     xml_url: https://www.space.com/feeds/all
@@ -263,82 +264,82 @@ sources:
     xml_url: https://science.nasa.gov/feed/?category_name=uap
     html_url: https://science.nasa.gov/uap/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 1
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Updated on 2026-07-20: Set to NASA UAP category feed to monitor for potential official updates. Enabled by default."
+    notes: "Updated on 2026-07-20: Set to NASA UAP category feed to monitor for potential official updates. Enabled by default. Disabled on 2026-12-12: The science.nasa.gov feed XML is malformed (missing space between two xmlns attributes) and has failed to parse since 2026-09-28; core yield was 0. NASA UAP coverage now comes from the Google News topic queries (ids 60-63). Entry kept so historical articles keep their source title in reports."
 
   - id: 26
     title: NASA Earth Science
     xml_url: https://science.nasa.gov/feed/?category_name=earth
     html_url: https://science.nasa.gov/earth/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 2
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: Test feed for NASA Earth category to evaluate relevance yield."
+    notes: "Added on 2026-07-20: Test feed for NASA Earth category to evaluate relevance yield. Disabled on 2026-12-12: The science.nasa.gov feed XML is malformed (missing space between two xmlns attributes) and has failed to parse since 2026-09-28; core yield was 0. NASA UAP coverage now comes from the Google News topic queries (ids 60-63). Entry kept so historical articles keep their source title in reports."
   - id: 27
     title: NASA Planetary Science
     xml_url: https://science.nasa.gov/feed/?category_name=planetary-science
     html_url: https://science.nasa.gov/planetary-science/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 3
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: Test feed for NASA Planetary Science category to evaluate relevance yield."
+    notes: "Added on 2026-07-20: Test feed for NASA Planetary Science category to evaluate relevance yield. Disabled on 2026-12-12: The science.nasa.gov feed XML is malformed (missing space between two xmlns attributes) and has failed to parse since 2026-09-28; core yield was 0. NASA UAP coverage now comes from the Google News topic queries (ids 60-63). Entry kept so historical articles keep their source title in reports."
   - id: 28
     title: NASA Astrophysics
     xml_url: https://science.nasa.gov/feed/?category_name=astrophysics
     html_url: https://science.nasa.gov/astrophysics/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 4
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: Test feed for NASA Astrophysics category to evaluate relevance yield."
+    notes: "Added on 2026-07-20: Test feed for NASA Astrophysics category to evaluate relevance yield. Disabled on 2026-12-12: The science.nasa.gov feed XML is malformed (missing space between two xmlns attributes) and has failed to parse since 2026-09-28; core yield was 0. NASA UAP coverage now comes from the Google News topic queries (ids 60-63). Entry kept so historical articles keep their source title in reports."
   - id: 29
     title: NASA Biological & Physical Sciences
     xml_url: https://science.nasa.gov/feed/?category_name=biological-physical
     html_url: https://science.nasa.gov/biological-physical/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 5
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: Test feed for NASA Biological & Physical category to evaluate relevance yield."
+    notes: "Added on 2026-07-20: Test feed for NASA Biological & Physical category to evaluate relevance yield. Disabled on 2026-12-12: The science.nasa.gov feed XML is malformed (missing space between two xmlns attributes) and has failed to parse since 2026-09-28; core yield was 0. NASA UAP coverage now comes from the Google News topic queries (ids 60-63). Entry kept so historical articles keep their source title in reports."
   - id: 30
     title: NASA Space Technology
     xml_url: https://science.nasa.gov/feed/?category_name=technology
     html_url: https://science.nasa.gov/technology/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 6
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: Test feed for NASA Space Technology category to evaluate relevance yield."
+    notes: "Added on 2026-07-20: Test feed for NASA Space Technology category to evaluate relevance yield. Disabled on 2026-12-12: The science.nasa.gov feed XML is malformed (missing space between two xmlns attributes) and has failed to parse since 2026-09-28; core yield was 0. NASA UAP coverage now comes from the Google News topic queries (ids 60-63). Entry kept so historical articles keep their source title in reports."
   - id: 31
     title: NASA AI in Science
     xml_url: https://science.nasa.gov/feed/?category_name=artificial-intelligence-science
     html_url: https://science.nasa.gov/artificial-intelligence-science/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 7
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-20: Test feed for NASA AI in Science category to evaluate relevance yield."
+    notes: "Added on 2026-07-20: Test feed for NASA AI in Science category to evaluate relevance yield. Disabled on 2026-12-12: The science.nasa.gov feed XML is malformed (missing space between two xmlns attributes) and has failed to parse since 2026-09-28; core yield was 0. NASA UAP coverage now comes from the Google News topic queries (ids 60-63). Entry kept so historical articles keep their source title in reports."
   - id: 32
     title: NASA Astrobiology
     xml_url: https://science.nasa.gov/feed/?category_name=astrobiology
     html_url: https://science.nasa.gov/astrobiology/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 8
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Updated on 2026-07-20: Migrated to the new NASA Science portal and updated feed URL to category-parameterized WordPress feed. Re-enabled."
+    notes: "Updated on 2026-07-20: Migrated to the new NASA Science portal and updated feed URL to category-parameterized WordPress feed. Re-enabled. Disabled on 2026-12-12: The science.nasa.gov feed XML is malformed (missing space between two xmlns attributes) and has failed to parse since 2026-09-28; core yield was 0. NASA UAP coverage now comes from the Google News topic queries (ids 60-63). Entry kept so historical articles keep their source title in reports."
   - id: 33
     title: The Black Vault Case Files (via Google News)
     xml_url: https://news.google.com/rss/search?q=site:theblackvault.com&hl=en-US&gl=US&ceid=US:en
@@ -413,10 +414,11 @@ sources:
     xml_url: https://astrobiology.com/feed
     html_url: https://astrobiology.com/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 8
     schedule_class: daily
     sanitization_profile: default_html_article
+    notes: "Disabled on 2026-12-12: Off-focus for the current UAP audience (526 approved items, almost all adjacent). Watchlist: re-evaluate on official-level disclosure or a major astrobiology finding that the UAP community discusses heavily. Entry kept so historical articles keep their source title in reports."
   - id: 41
     title: Avi Loeb (Medium)
     xml_url: https://avi-loeb.medium.com/feed
@@ -490,21 +492,22 @@ sources:
     xml_url: https://curtjaimungal.substack.com/feed
     html_url: https://curtjaimungal.substack.com/
     category_id: 5
-    enabled: true
+    enabled: false
     fetch_group: 8
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "[PODCAST] Substack hybrid feed. Re-enabled on 2026-07-21. Contains both audio podcast episodes (with <enclosure>) and plain-text newsletter articles. Developers can check for the presence of <enclosure> to route items between standard text and audio pipelines."
+    notes: "[PODCAST] Substack hybrid feed. Re-enabled on 2026-07-21. Contains both audio podcast episodes (with <enclosure>) and plain-text newsletter articles. Developers can check for the presence of <enclosure> to route items between standard text and audio pipelines. Disabled on 2026-12-12: No UAP content (20 items, 0 core) and the VPS is blocked with HTTP 403 by the Substack host. Entry kept so historical articles keep their source title in reports."
 
   - id: 49
     title: UK National Archives (UFO)
     xml_url: https://discovery.nationalarchives.gov.uk/results/rss?_q=UFO
     html_url: https://discovery.nationalarchives.gov.uk/
     category_id: 1
-    enabled: true
+    enabled: false
     fetch_group: 1
     schedule_class: daily
     sanitization_profile: default_html_article
+    notes: "Disabled on 2026-12-12: The AWS WAF challenge answers HTTP 202 with an empty body (counted as a success), the catalogue carries no publication dates, and the MOD UFO reporting window closed in 2009, so no new files are expected. Entry kept so historical articles keep their source title in reports."
   - id: 50
     title: Earthfiles.com (Linda Moulton Howe)
     xml_url: https://www.earthfiles.com/feed/
@@ -519,10 +522,11 @@ sources:
     xml_url: https://www.energy.gov/rss.xml
     html_url: https://www.energy.gov/
     category_id: 1
-    enabled: true
+    enabled: false
     fetch_group: 3
     schedule_class: daily
     sanitization_profile: default_html_article
+    notes: "Disabled on 2026-12-12: Feed is stuck at 2020-06 and its day-to-day content (oil, grid, wind) barely intersects UAP. Watchlist: re-evaluate on official-level disclosure or a government admission of non-conventional energy or propulsion programs. Entry kept so historical articles keep their source title in reports."
   - id: 52
     title: UFO FOTOCAT BLOG
     xml_url: https://fotocat.blogspot.com/feeds/posts/default?alt=rss
@@ -537,11 +541,11 @@ sources:
     xml_url: https://news.google.com/rss/search?q=site:huffpost.com+%28%22tech%22+OR+%22UFO%22+OR+%22UAP%22%29&hl=en-US&gl=US&ceid=US:en
     html_url: https://www.huffpost.com/
     category_id: 5
-    enabled: true
+    enabled: false
     fetch_group: 5
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-21: Re-enabled HuffPost via Google News search RSS to bypass deprecated UK localized feeds and monitor general tech/UAP reports."
+    notes: "Added on 2026-07-21: Re-enabled HuffPost via Google News search RSS to bypass deprecated UK localized feeds and monitor general tech/UAP reports. Disabled on 2026-12-12: The tech term matched site-wide navigation text and filled the 100-item Google News cap; replaced by the single-site UFO/UAP query (id 101). Entry kept so historical articles keep their source title in reports."
 
   - id: 54
     title: JPost (UFO/UAP via Google News)
@@ -746,11 +750,11 @@ sources:
     xml_url: https://www.popularmechanics.com/rss/culture.xml
     html_url: https://www.popularmechanics.com/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 3
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Added on 2026-07-17: Active pop culture and sci-fi/mystery feed from Popular Mechanics."
+    notes: "Added on 2026-07-17: Active pop culture and sci-fi/mystery feed from Popular Mechanics. Disabled on 2026-12-12: Wrong category feed (pop culture and sale content, 0 approved items); the outlet UFO reports are already covered by the Google News topic queries. Entry kept so historical articles keep their source title in reports."
   - id: 76
     title: Reddit r/UFOs Community Feed
     xml_url: https://www.reddit.com/r/UFOs/.rss
@@ -767,12 +771,13 @@ sources:
     xml_url: https://www.reddit.com/r/space/.rss
     html_url: https://www.reddit.com/r/space/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 5
     schedule_class: daily
     sanitization_profile: default_html_article
     request_headers:
       User-Agent: "pc:exopolitics.ingest:v1.0.0 (by /u/exopolitics_bot)"
+    notes: "Disabled on 2026-12-12: Anonymous Reddit fetching is no longer possible and the subreddit is off-topic for UAP. Entry kept so historical articles keep their source title in reports."
   - id: 78
     title: Reuters Science & Space (via Google News)
     xml_url: https://news.google.com/rss/search?q=site:reuters.com+%28science+OR+space+OR+technology%29&hl=en-US&gl=US&ceid=US:en
@@ -814,10 +819,11 @@ sources:
     title: Sky & Telescope
     xml_url: https://www.skyandtelescope.com/feed/
     category_id: 3
-    enabled: true
+    enabled: false
     fetch_group: 2
     schedule_class: daily
     sanitization_profile: default_html_article
+    notes: "Disabled on 2026-12-12: Cloudflare blocks every programmatic request (not bypassed) and the yield was 0 core. Entry kept so historical articles keep their source title in reports."
   - id: 83
     title: 奇客Solidot–传递最新科技情报
     xml_url: https://www.solidot.org/index.rss
@@ -888,11 +894,11 @@ sources:
     xml_url: https://www.ufomatrix.org/feeds/posts/default
     html_url: https://www.ufomatrix.org/
     category_id: 5
-    enabled: true
+    enabled: false
     fetch_group: 2
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Kept enabled per user request on 2026-07-17. Known issues: Cloudflare 403 blocks (11.11% fetch success) and low curation yield (8.00% approval) due to opinionated/clickbait filtering."
+    notes: "Kept enabled per user request on 2026-07-17. Known issues: Cloudflare 403 blocks (11.11% fetch success) and low curation yield (8.00% approval) due to opinionated/clickbait filtering. Disabled on 2026-12-12: Cloudflare blocks every programmatic request; replaced by the Google News single-site query (id 102). Entry kept so historical articles keep their source title in reports."
   - id: 91
     title: UFOnutt Blog (Chuck Zukowski)
     xml_url: https://www.ufonut.com/feed/
@@ -944,11 +950,11 @@ sources:
     xml_url: https://news.google.com/rss/search?q=site:vault.fbi.gov+%22unexplained+phenomenon%22&hl=en-US&gl=US&ceid=US:en
     html_url: https://vault.fbi.gov/
     category_id: 1
-    enabled: true
+    enabled: false
     fetch_group: 8
     schedule_class: daily
     sanitization_profile: default_html_article
-    notes: "Enabled: Switched to Google News RSS search to bypass Cloudflare Turnstile blocks (403) on direct access to vault.fbi.gov/unexplained-phenomenon/rss.xml."
+    notes: "Enabled: Switched to Google News RSS search to bypass Cloudflare Turnstile blocks (403) on direct access to vault.fbi.gov/unexplained-phenomenon/rss.xml. Disabled on 2026-12-12: Historical document archive with no new content (latest documents from 2021); any important new release would also be reported by the UAP media. Entry kept so historical articles keep their source title in reports."
 
   - id: 97
     title: WEAPONIZED with Jeremy Corbell & George Knapp
@@ -970,3 +976,318 @@ sources:
     schedule_class: daily
     sanitization_profile: default_html_article
     notes: "Updated on 2026-07-17: Replaced defunct WeChat proxy search URL with working official site RSS feed."
+
+  - id: 99
+    title: The Debrief (site-wide feed)
+    xml_url: https://thedebrief.org/rss/THEDEBRIEF/full
+    html_url: https://thedebrief.org/
+    category_id: 3
+    enabled: true
+    fetch_group: 3
+    schedule_class: hourly
+    sanitization_profile: default_html_article
+    sanitization_overrides:
+      input_preference:
+        - content
+        - summary
+    notes: "Added on 2026-12-12: Replaces the seven retired The Debrief category feeds (ids 12-18), which 404 since the 2026-11-17 Roundtable platform migration. First pilot of the sanitization_overrides input_preference override: the full article body (content:encoded) is stored instead of the ~200 character summary. Category label follows the main The Debrief entry (id 12); the feed covers defense and science alike. Cross-source dedup does not match ids 12-18 (different canonical URLs), so articles already ingested there are not reclassified."
+  - id: 100
+    title: DefenseScoop UAP (via tag feed)
+    xml_url: https://defensescoop.com/tag/uap/feed/
+    html_url: https://defensescoop.com/tag/uap/
+    category_id: 1
+    enabled: true
+    fetch_group: 4
+    schedule_class: hourly
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: Direct subscription to the UAP tag feed for first-hand reporting and full text. Must be verified with Python on the VPS before deployment; if it answers 403 there, set enabled to false and rely on the Google News topic queries (ids 60, 63) as the fallback. Direct-feed URLs do not match the existing Google News redirect URLs, so the same article can be ingested twice."
+  - id: 101
+    title: HuffPost UFO/UAP (via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:huffpost.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.huffpost.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 5
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: Replaces the retired id 53 query, whose tech term matched site-wide navigation text and filled the 100-item Google News cap. Single-site query with intitle filters and a 30-day window; articles that mention UFO only in the body are missed by design."
+  - id: 102
+    title: UFO MatriX (via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:ufomatrix.org+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.ufomatrix.org/
+    category_id: 5
+    enabled: true
+    fetch_group: 6
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: Replaces the retired id 90 Blogger feed, which Cloudflare blocks for all programmatic access. Google News single-site query without an intitle filter (the site is a UFO-only outlet) and with a 30-day window; only titles are available through this route."
+  - id: 103
+    title: CNN (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:cnn.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.cnn.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 3
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:cnn.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 104
+    title: Fox News (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:foxnews.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.foxnews.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 4
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:foxnews.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 105
+    title: Reuters (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:reuters.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.reuters.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 5
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:reuters.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 106
+    title: AP (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:apnews.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://apnews.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 6
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:apnews.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 107
+    title: CBS News (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:cbsnews.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.cbsnews.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 7
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:cbsnews.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 108
+    title: NBC News (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:nbcnews.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.nbcnews.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 8
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:nbcnews.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 109
+    title: ABC News (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:abcnews.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://abcnews.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 1
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:abcnews.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 110
+    title: The Hill (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:thehill.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://thehill.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 2
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:thehill.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 111
+    title: USA Today (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:usatoday.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.usatoday.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 3
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:usatoday.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 112
+    title: The Guardian (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:theguardian.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.theguardian.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 4
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:theguardian.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 113
+    title: PBS (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:pbs.org+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.pbs.org/
+    category_id: 5
+    enabled: true
+    fetch_group: 5
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:pbs.org (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 114
+    title: House.gov (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:house.gov+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://house.gov/
+    category_id: 1
+    enabled: true
+    fetch_group: 6
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for an official government source (site:house.gov (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 115
+    title: DVIDS (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:dvidshub.net+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.dvidshub.net/
+    category_id: 1
+    enabled: true
+    fetch_group: 7
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for an official government source (site:dvidshub.net (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 116
+    title: KLAS 8 (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:8newsnow.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://8newsnow.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 8
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:8newsnow.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 117
+    title: NewsNation (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:newsnationnow.com+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.newsnationnow.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 1
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:newsnationnow.com (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 118
+    title: New York Times (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:nytimes.com+%28intitle:UFO+OR+intitle:UAP+OR+intitle:%22U.F.O.%22%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.nytimes.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 2
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:nytimes.com (intitle:UFO OR intitle:UAP) when:30d) plus an extra intitle:U.F.O. term, because the outlet spells the acronym with periods. The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 119
+    title: Washington Post (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:washingtonpost.com+%28intitle:UFO+OR+intitle:UAP+OR+intitle:%22U.F.O.%22%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.washingtonpost.com/
+    category_id: 5
+    enabled: true
+    fetch_group: 3
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media (site:washingtonpost.com (intitle:UFO OR intitle:UAP) when:30d) plus an extra intitle:U.F.O. term, because the outlet spells the acronym with periods. The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 120
+    title: US Department of Defense (war.gov) (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:war.gov+%28intitle:UFO+OR+intitle:UAP+OR+intitle:%22Unidentified+Anomalous%22%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.war.gov/
+    category_id: 1
+    enabled: true
+    fetch_group: 4
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for the department site (site:war.gov (intitle:UFO OR intitle:UAP) when:30d) plus an extra intitle:Unidentified Anomalous term, because the department uses that wording. The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 121
+    title: BBC (UFO/UAP via Google News)
+    xml_url: https://news.google.com/rss/search?q=%28site:bbc.com+OR+site:bbc.co.uk%29+%28intitle:UFO+OR+intitle:UAP%29+when:30d&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.bbc.com/news
+    category_id: 5
+    enabled: true
+    fetch_group: 5
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: First-layer single-site query for mainstream media; one query covers both BBC domains ((site:bbc.com OR site:bbc.co.uk) (intitle:UFO OR intitle:UAP) when:30d). The intitle filter plus the 30-day window keeps the 100-item Google News cap from filling with unrelated pages; articles that mention UFO only in the body are missed by design."
+  - id: 122
+    title: Fox News Space (via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:foxnews.com+%28space+OR+astronomy+OR+cosmos%29&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.foxnews.com/science
+    category_id: 3
+    enabled: true
+    fetch_group: 6
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: Second-layer broad section query mirroring CNN ids 1-5 with the foxnews.com domain (same terms, same frequency). Purpose: balance a watch limited to CNN and HuffPost, since UAP disclosure is cross-party, and act as a sentinel for UAP news drifting into other sections once disclosure starts. Review quarterly whether these broad queries surface unique core items the single-site queries miss; widen or narrow (CNN included) on that evidence."
+  - id: 123
+    title: Fox News Science (via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:foxnews.com+%28science+OR+research+OR+discovery%29&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.foxnews.com/science
+    category_id: 3
+    enabled: true
+    fetch_group: 7
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: Second-layer broad section query mirroring CNN ids 1-5 with the foxnews.com domain (same terms, same frequency). Purpose: balance a watch limited to CNN and HuffPost, since UAP disclosure is cross-party, and act as a sentinel for UAP news drifting into other sections once disclosure starts. Review quarterly whether these broad queries surface unique core items the single-site queries miss; widen or narrow (CNN included) on that evidence."
+  - id: 124
+    title: Fox News Politics (via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:foxnews.com+politics&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.foxnews.com/politics
+    category_id: 1
+    enabled: true
+    fetch_group: 8
+    schedule_class: hourly
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: Second-layer broad section query mirroring CNN ids 1-5 with the foxnews.com domain (same terms, same frequency). Purpose: balance a watch limited to CNN and HuffPost, since UAP disclosure is cross-party, and act as a sentinel for UAP news drifting into other sections once disclosure starts. Review quarterly whether these broad queries surface unique core items the single-site queries miss; widen or narrow (CNN included) on that evidence."
+  - id: 125
+    title: Fox News World (via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:foxnews.com+world&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.foxnews.com/world
+    category_id: 5
+    enabled: true
+    fetch_group: 1
+    schedule_class: hourly
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: Second-layer broad section query mirroring CNN ids 1-5 with the foxnews.com domain (same terms, same frequency). Purpose: balance a watch limited to CNN and HuffPost, since UAP disclosure is cross-party, and act as a sentinel for UAP news drifting into other sections once disclosure starts. Review quarterly whether these broad queries surface unique core items the single-site queries miss; widen or narrow (CNN included) on that evidence."
+  - id: 126
+    title: Fox News Tech (via Google News)
+    xml_url: https://news.google.com/rss/search?q=site:foxnews.com+%28technology+OR+engineering%29&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.foxnews.com/tech
+    category_id: 3
+    enabled: true
+    fetch_group: 2
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: Second-layer broad section query mirroring CNN ids 1-5 with the foxnews.com domain (same terms, same frequency). Purpose: balance a watch limited to CNN and HuffPost, since UAP disclosure is cross-party, and act as a sentinel for UAP news drifting into other sections once disclosure starts. Review quarterly whether these broad queries surface unique core items the single-site queries miss; widen or narrow (CNN included) on that evidence."
+  - id: 127
+    title: 'Google News: Exotic Technology Phrases (UFO/UAP)'
+    xml_url: https://news.google.com/rss/search?q=%28%22reverse+engineering%22+UFO%29+OR+%22anti-gravity%22+OR+%22antigravity%22+OR+%22advanced+propulsion%22+OR+%22exotic+technology%22&hl=en-US&gl=US&ceid=US:en
+    html_url: https://news.google.com/
+    category_id: 4
+    enabled: true
+    fetch_group: 3
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: New cross-site topic query carrying the technical phrases kept from the retired id 53: (reverse engineering UFO) OR anti-gravity OR antigravity OR advanced propulsion OR exotic technology. Kept in a separate source id from id 60 so its own noise ratio can be measured (id 60 already reaches the 100-item cap on most runs). Not yet sampled against the live feed because Google News rate limits this host."
+  - id: 128
+    title: 'Google News: SETI Institute Statements'
+    xml_url: https://news.google.com/rss/search?q=site:seti.org+%28UFO+OR+UAP+OR+%22non-human%22%29&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.seti.org/
+    category_id: 3
+    enabled: true
+    fetch_group: 4
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: SETI tracking query 1 of 2. Watches the institute's own statements about non-human intelligence instead of subscribing to the site (the full-site feed is 127 of 128 items adjacent). No when: window by decision: adding intitle or when:30d was measured to return 0 items. Watchlist: reconsider a direct subscription if SETI publicly acknowledges or starts studying a link between UAP and non-human intelligence."
+  - id: 129
+    title: 'Google News: SETI in UFO/UAP Coverage'
+    xml_url: https://news.google.com/rss/search?q=%22SETI%22+%28UFO+OR+UAP%29&hl=en-US&gl=US&ceid=US:en
+    html_url: https://www.seti.org/
+    category_id: 3
+    enabled: true
+    fetch_group: 5
+    schedule_class: daily
+    sanitization_profile: default_html_article
+    notes: "Added on 2026-12-12: SETI tracking query 2 of 2, covering reporting and controversy about SETI. No when: window by decision: adding intitle or when:30d was measured to return 0 items."

@@ -543,11 +543,17 @@ EXPECTED_ACTIVE_CONFIG_WARNINGS = [
     "sources.yaml [Source ID 79 ('Scientific American Content: Global')]: Missing html_url",
     "sources.yaml [Source ID 82 ('Sky & Telescope')]: Missing html_url",
     "sources.yaml [Source ID 83 ('奇客Solidot–传递最新科技情报')]: Missing html_url",
+    "Duplicate html_url 'https://thedebrief.org/' found across multiple source IDs: [12, 99]",
     "Duplicate html_url 'https://www.theblackvault.com/' found across multiple source IDs: [33, 34]",
-    "Duplicate html_url 'https://www.cbsnews.com/' found across multiple source IDs: [43, 44, 45, 46]",
-    "Duplicate html_url 'https://news.google.com/' found across multiple source IDs: [60, 61, 62, 63, 64]",
+    "Duplicate html_url 'https://www.cbsnews.com/' found across multiple source IDs: [43, 44, 45, 46, 107]",
+    "Duplicate html_url 'https://www.huffpost.com/' found across multiple source IDs: [53, 101]",
+    "Duplicate html_url 'https://news.google.com/' found across multiple source IDs: [60, 61, 62, 63, 64, 127]",
     "Duplicate html_url 'https://www.popularmechanics.com/' found across multiple source IDs: [72, 73, 74, 75]",
+    "Duplicate html_url 'https://www.theguardian.com/' found across multiple source IDs: [85, 112]",
+    "Duplicate html_url 'https://www.ufomatrix.org/' found across multiple source IDs: [90, 102]",
     "Duplicate html_url 'https://www.universetoday.com/' found across multiple source IDs: [94, 95]",
+    "Duplicate html_url 'https://www.foxnews.com/science' found across multiple source IDs: [122, 123]",
+    "Duplicate html_url 'https://www.seti.org/' found across multiple source IDs: [128, 129]",
 ]
 
 
